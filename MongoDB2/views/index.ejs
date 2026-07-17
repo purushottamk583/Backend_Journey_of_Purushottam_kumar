@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Chats</title>
+    <link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Whatsapp</h1>
+    </div>
+    <form method="get" action="/chats/new">
+        <button type="submit">New Chat</button>
+    </form>
+    <br>
+    <% for(let chat of chats) { %>
+        <div class="chats">
+            <h3><%= chat.from %></h3>
+            <div class="Msg">
+            <form method="get" action="/chats/<%= chat._id %>/edit">
+                <p><%= chat.Msg %></p>
+                <button>Edit</button>
+            </form>
+            <br><br>
+            <form method="post" action="/chats/<%= chat._id %>?_method=DELETE">
+                <button>Delete</button>
+            </form>
+            <form method="get" action="/chats/<%= chat._id %>">
+                <button>Show</button>
+            </form>
+            </div>
+            <hr>
+            <p><%= chat.createdAt.toString().split(" ")[4]%></p>
+            <p><%= chat.createdAt.toString().split(" ").slice(0, 4).join(" ") %></p>
+        </div>
+    <% } %> 
+</body>
+</html>

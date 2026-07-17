@@ -1,0 +1,139 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    padding: 20px;
+    color: white;
+}
+
+/* Main Container */
+form{
+    width: 100%;
+    max-width: 650px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+    backdrop-filter: blur(12px);
+    padding: 35px;
+    border-radius: 22px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+    animation: fadeIn 0.5s ease;
+}
+
+/* Heading */
+h2{
+    color: #25D366;
+    margin-bottom: 15px;
+    font-size: 2.2rem;
+    text-align: center;
+    text-shadow: 0 0 15px rgba(37, 211, 102, 0.5);
+}
+
+/* Description */
+p{
+    margin-bottom: 25px;
+    font-size: 1rem;
+    color: rgba(255,255,255,0.85);
+    text-align: center;
+    line-height: 1.6;
+}
+
+p b{
+    color: #25D366;
+}
+
+/* Textarea */
+textarea{
+    width: 100%;
+    min-height: 220px;
+    padding: 18px;
+    border: none;
+    outline: none;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.12);
+    color: white;
+    font-size: 1rem;
+    line-height: 1.6;
+    resize: none;
+    transition: 0.3s ease;
+    border: 1px solid transparent;
+}
+
+/* Focus Effect */
+textarea:focus{
+    border: 1px solid #25D366;
+    box-shadow: 0 0 12px rgba(37, 211, 102, 0.4);
+    background: rgba(255,255,255,0.16);
+}
+
+/* Button */
+button{
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    background: #25D366;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 18px rgba(37, 211, 102, 0.4);
+}
+
+button:hover{
+    background: #1ebe5d;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(37, 211, 102, 0.5);
+}
+
+/* Animation */
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media(max-width: 768px){
+
+    h2{
+        font-size: 1.8rem;
+    }
+
+    p{
+        font-size: 0.95rem;
+    }
+
+    form{
+        padding: 25px;
+    }
+
+    textarea{
+        min-height: 180px;
+        padding: 15px;
+    }
+
+    button{
+        padding: 13px;
+    }
+}

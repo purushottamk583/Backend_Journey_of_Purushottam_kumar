@@ -1,0 +1,40 @@
+<%- include("includes/head.ejs") %>
+ <body>
+
+    <div class="container">
+
+        <h1>This page belongs to <span>@<%= data.name %></span></h1>
+
+        <div class="btns">
+            <button>Follow</button>
+            <button>Message</button>
+        </div>
+
+        <p class="stats">
+            Followers: <%= data.followers %>
+            &nbsp; &nbsp;
+            Following: <%= data.following %>
+        </p>
+
+        <hr>
+
+        <div class="posts">
+            <% for(post of data.posts) { %>
+
+                <div class="post">
+                    <img src="<%= post.image %>" alt="image">
+
+                    <p>
+                        ❤️ Likes: <%= post.likes %>
+                        <br>
+                        💬 Comments: <%= post.comments %>
+                    </p>
+                </div>
+
+            <% } %>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #eef2ff, #dbeafe);
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #1e293b;
+}
+
+/* Main Container */
+.container{
+    width: 100%;
+    max-width: 750px;
+    text-align: center;
+}
+
+/* Heading */
+h2{
+    font-size: 2.7rem;
+    margin-bottom: 18px;
+    color: #1e3a8a;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Post ID */
+h4{
+    font-size: 1rem;
+    color: #475569;
+    margin-bottom: 22px;
+    font-weight: 500;
+}
+
+/* Post Card */
+.post{
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    border: 1px solid rgba(255,255,255,0.4);
+    transition: all 0.3s ease;
+    text-align: left;
+}
+
+.post:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* Username */
+.user{
+    color: #2563eb;
+    font-size: 1.4rem;
+    margin-bottom: 18px;
+    font-weight: 600;
+}
+
+/* Post Content */
+.post h4:last-child{
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #334155;
+    font-weight: 400;
+    word-wrap: break-word;
+}
+
+/* Responsive Design */
+@media (max-width: 768px){
+
+    body{
+        padding: 20px;
+    }
+
+    h2{
+        font-size: 2rem;
+    }
+
+    .post{
+        padding: 25px;
+    }
+
+    .user{
+        font-size: 1.2rem;
+    }
+
+    .post h4:last-child{
+        font-size: 0.98rem;
+        line-height: 1.7;
+    }
+}

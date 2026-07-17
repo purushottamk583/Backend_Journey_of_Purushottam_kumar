@@ -1,0 +1,135 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #eef2ff, #dbeafe);
+    min-height: 100vh;
+    padding: 40px 20px;
+    color: #1e293b;
+}
+
+/* Heading */
+h1{
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 40px;
+    color: #1e3a8a;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Post Card */
+.post{
+    max-width: 750px;
+    margin: 20px auto;
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255,255,255,0.4);
+}
+
+.post:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* Username */
+.user{
+    color: #2563eb;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+/* Content */
+.content{
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 18px;
+    color: #334155;
+}
+
+/* Links */
+a{
+    text-decoration: none;
+    color: white;
+    background: #2563eb;
+    padding: 10px 18px;
+    border-radius: 10px;
+    display: inline-block;
+    margin-right: 10px;
+    margin-top: 10px;
+    font-size: 0.95rem;
+    transition: 0.3s ease;
+}
+
+a:hover{
+    background: #1d4ed8;
+    transform: scale(1.05);
+}
+
+/* Delete Button */
+button{
+    margin-top: 12px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 10px;
+    background: #ef4444;
+    color: white;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover{
+    background: #dc2626;
+    transform: scale(1.05);
+}
+
+/* Create Post Button */
+body > a{
+    display: block;
+    width: fit-content;
+    margin: 40px auto;
+    background: #16a34a;
+    padding: 14px 24px;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+body > a:hover{
+    background: #15803d;
+}
+
+/* Responsive Design */
+@media (max-width: 768px){
+
+    h1{
+        font-size: 2.2rem;
+    }
+
+    .post{
+        padding: 20px;
+    }
+
+    a,
+    button{
+        width: 100%;
+        text-align: center;
+        margin-right: 0;
+    }
+
+    .content{
+        font-size: 0.95rem;
+    }
+}

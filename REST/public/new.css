@@ -1,0 +1,131 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #eef2ff, #dbeafe);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Form Container */
+form{
+    width: 100%;
+    max-width: 650px;
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    border: 1px solid rgba(255,255,255,0.4);
+    transition: 0.3s ease;
+}
+
+form:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* Heading */
+h2{
+    position: absolute;
+    top: 50px;
+    text-align: center;
+    width: 100%;
+    font-size: 2.8rem;
+    color: #1e3a8a;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Input Field */
+input{
+    width: 100%;
+    padding: 14px 18px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    outline: none;
+    font-size: 1rem;
+    background: #f8fafc;
+    margin-bottom: 18px;
+    transition: 0.3s ease;
+}
+
+input:focus{
+    border-color: #2563eb;
+    background: white;
+    box-shadow: 0 0 10px rgba(37,99,235,0.2);
+}
+
+/* Textarea */
+textarea{
+    width: 100%;
+    min-height: 180px;
+    resize: none;
+    padding: 16px 18px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    outline: none;
+    font-size: 1rem;
+    background: #f8fafc;
+    line-height: 1.6;
+    transition: 0.3s ease;
+}
+
+textarea:focus{
+    border-color: #2563eb;
+    background: white;
+    box-shadow: 0 0 10px rgba(37,99,235,0.2);
+}
+
+/* Button */
+button{
+    width: 100%;
+    margin-top: 22px;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover{
+    transform: scale(1.02);
+    box-shadow: 0 10px 20px rgba(37,99,235,0.25);
+}
+
+/* Placeholder */
+input::placeholder,
+textarea::placeholder{
+    color: #64748b;
+}
+
+/* Responsive Design */
+@media (max-width: 768px){
+
+    h2{
+        font-size: 2rem;
+        top: 30px;
+    }
+
+    form{
+        padding: 25px;
+    }
+
+    textarea{
+        min-height: 150px;
+    }
+}

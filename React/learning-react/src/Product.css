@@ -1,0 +1,12 @@
+.Product{
+    border: 1px solid rgb(10, 10, 10);
+    border-radius: 10px;
+    margin-bottom: 20px;
+     align-items: center;
+    margin-left: 10px;
+    height: 158px;
+ }
+
+ p{
+    margin-left: 10px;
+ }

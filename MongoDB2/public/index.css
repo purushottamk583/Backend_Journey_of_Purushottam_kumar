@@ -1,0 +1,206 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    min-height: 100vh;
+    padding: 30px 15px;
+    color: white;
+}
+
+/* Header */
+.header{
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.header h1{
+    font-size: 3rem;
+    color: #25D366;
+    text-shadow: 0 0 15px rgba(37, 211, 102, 0.6);
+    letter-spacing: 2px;
+}
+
+/* New Chat Button */
+body > form{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+body > form button{
+    padding: 12px 28px;
+    border: none;
+    border-radius: 30px;
+    background: #25D366;
+    color: white;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+}
+
+body > form button:hover{
+    transform: translateY(-3px);
+    background: #1ebe5d;
+}
+
+/* Chat Card */
+.chats{
+    width: 90%;
+    max-width: 650px;
+    margin: 20px auto;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 22px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+    transition: 0.3s ease;
+}
+
+.chats:hover{
+    transform: translateY(-5px) scale(1.01);
+    box-shadow: 0 12px 35px rgba(0,0,0,0.45);
+}
+
+/* Sender Name */
+.chats h3{
+    color: #25D366;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+/* Message Box */
+.Msg{
+    background: #c4e7a9;
+    color: #111;
+    padding: 18px;
+    border-radius: 18px;
+    position: relative;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.Msg p{
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    word-wrap: break-word;
+}
+
+/* Message Tail */
+.Msg::before{
+    content: "";
+    position: absolute;
+    top: 12px;
+    left: -10px;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-right: 10px solid #dcf8c6;
+}
+
+/* Buttons Section */
+.Msg form{
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.Msg button{
+    border: none;
+    padding: 9px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+/* Edit Button */
+.Msg form:first-child button{
+    background: #007bff;
+    color: white;
+}
+
+.Msg form:first-child button:hover{
+    background: #005fd1;
+    transform: scale(1.05);
+}
+
+/* Delete Button */
+.Msg form:last-child button{
+    background: #ff4d4d;
+    color: white;
+}
+
+.Msg form:last-child button:hover{
+    background: #d93636;
+    transform: scale(1.05);
+}
+
+/* Divider */
+hr{
+    border: none;
+    height: 1px;
+    background: rgba(255,255,255,0.1);
+    margin: 18px 0;
+}
+
+/* Date & Time */
+.chats p:last-child{
+    color: rgba(255,255,255,0.9);
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-top: 6px;
+}
+
+/* Time */
+.chats p:nth-last-child(2){
+    color: #0c963e;
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+/* Responsive Design */
+@media(max-width: 768px){
+
+    .header h1{
+        font-size: 2.2rem;
+    }
+
+    .chats{
+        width: 100%;
+        padding: 18px;
+    }
+
+    .Msg{
+        padding: 15px;
+    }
+
+    .Msg p{
+        font-size: 0.95rem;
+    }
+
+    .Msg button{
+        margin-top: 8px;
+        width: 100%;
+    }
+
+    .Msg form{
+        display: block;
+        margin-right: 0;
+    }
+
+    body > form button{
+        width: 100%;
+        max-width: 250px;
+    }
+}

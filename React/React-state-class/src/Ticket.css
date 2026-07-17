@@ -1,0 +1,23 @@
+/* .ticket{
+    border: 2px solid grey;
+    border-radius: 10px;
+    height: 200px;
+    width: 200px;
+    margin: 10px 10px 10px 440px;
+    font-size: 30px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+} */
+
+.ticket{
+    border: 1px solid white;
+    border-radius: 10px;
+    height: 100px;
+    width: 200px;
+    color: white;
+    background: linear-gradient(135deg,#270350,#9474b4,#6dd5ed);
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 800;
+}
